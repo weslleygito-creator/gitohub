@@ -4,7 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gito Hub — Free Downloads</title>
-<script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ========================================================================= -->
+  <!-- [ADSTERRA SLOT 1 - POPUNDER]                                              -->
+  <!-- Cole aqui o script "Popunder" gerado no painel da Adsterra (abre janela   -->
+  <!-- nova automaticamente no primeiro clique do visitante em qualquer lugar).  -->
+  <!-- Exemplo: <script type='text/javascript' src='//plXXXX.highperformanceformat.com/...'></script> -->
+  <!-- ========================================================================= -->
+
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -77,7 +85,7 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col items-center pb-12 selection:bg-blue-600 selection:text-white">
+<body class="min-h-screen flex flex-col items-center pb-24 selection:bg-blue-600 selection:text-white">
 
   <!-- Container Principal Responsivo -->
   <div class="w-full max-w-2xl px-4 pt-5 sm:pt-8 flex flex-col gap-5">
@@ -140,15 +148,14 @@
       <div class="grid grid-cols-3 gap-3" id="categoryGrid"></div>
     </section>
 
-    <!-- 4. ÁREA INFORMATIVA DO DOWNLOAD -->
-    <section aria-label="Como funciona a publicidade" class="w-full my-1">
-      <div class="w-full rounded-2xl bg-hub-surface border border-hub-border ad-container-pattern px-4 py-5 flex flex-col items-center justify-center text-center min-h-[108px] relative overflow-hidden">
-        <span class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-1">ACESSO GRATUITO</span>
-        <p class="text-sm font-medium text-slate-200">Downloads gratuitos com apoio de parceiros</p>
-        <span class="text-[11px] text-slate-500 mt-1">A página do patrocinador será aberta antes do download</span>
-        <a href="https://ardance.org/4/9423b9014bba2b4368af6ae007ed84a4" target="_blank" rel="sponsored nofollow noopener noreferrer" class="mt-3 inline-flex items-center justify-center rounded-xl border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-bold text-blue-200 hover:bg-blue-500/20 transition-colors">
-          VISIT SPONSOR OFFER ↗
-        </a>
+    <!-- ========================================================================= -->
+    <!-- 4. ADSTERRA NATIVE BANNER                                                -->
+    <!-- ========================================================================= -->
+    <section aria-label="Publicidade" class="w-full my-2 flex justify-center">
+      <div class="w-full flex flex-col items-center justify-center overflow-hidden">
+        <span class="text-[10px] font-bold tracking-widest uppercase text-slate-500 mb-2">PUBLICIDADE</span>
+        <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/20903dc5e0da9abf79f1605f74de9ba4"></script>
+        <div id="container-20903dc5e0da9abf79f1605f74de9ba4" class="w-full"></div>
       </div>
     </section>
 
@@ -170,7 +177,7 @@
       </span>
     </div>
 
-    <!-- 5. LISTA DE ARQUIVOS / TEMPLATES -->
+    <!-- 5. LISTA DE ARQUIVOS / TEMPLATES (COM SLOTS DE NATIVE BANNER ADSTERRA) -->
     <main id="filesContainer" class="flex flex-col gap-3.5"></main>
 
     <!-- ESTADO VAZIO INICIAL -->
@@ -184,13 +191,13 @@
         Nenhum template publicado ainda
       </h3>
       <p id="emptyStateDesc" class="text-xs sm:text-sm text-slate-400 max-w-sm leading-relaxed">
-        Sua biblioteca está pronta! Cadastre seus arquivos e disponibilize downloads gratuitos.
+        Sua biblioteca está pronta com Adsterra e download instantâneo sem espera! Cadastre seus arquivos abaixo.
       </p>
       <div class="flex flex-wrap items-center justify-center gap-2 mt-2">
         <button
           type="button"
           id="emptyActionPrimary"
-          onclick="openCreatorModal()"
+          onclick="openCreatorModal('files')"
           class="px-4 py-2.5 rounded-xl bg-hub-accent hover:bg-hub-accentHover text-white text-xs font-bold uppercase tracking-wider transition-colors shadow-md shadow-blue-950/50"
         >
           + Adicionar Primeiro Template
@@ -206,8 +213,20 @@
       </div>
     </div>
 
+    <!-- ========================================================================= -->
+    <!-- 6. [ADSTERRA SLOT 5 - BANNER RODAPÉ 728x90 / 320x50]                      -->
+    <!-- ========================================================================= -->
+    <section aria-label="Publicidade Rodapé" class="w-full mt-2">
+      <div id="adsterra-footer-banner" class="w-full rounded-2xl bg-hub-surface border border-hub-border ad-container-pattern px-3 py-4 flex flex-col items-center justify-center text-center min-h-[100px] overflow-x-auto">
+        <!-- COLE AQUI O CÓDIGO DO BANNER DE RODAPÉ DA ADSTERRA (728x90 ou 320x50) -->
+        <span class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-1">PUBLICIDADE • ADSTERRA</span>
+        <p class="text-xs sm:text-sm font-medium text-slate-300">Slot Banner Rodapé (728x90 / 320x50)</p>
+        <span class="text-[11px] text-slate-500 mt-0.5">Cole o script do Banner Adsterra dentro da div #adsterra-footer-banner</span>
+      </div>
+    </section>
+
     <!-- RODAPÉ COM PÁGINAS LEGAIS E GERADOR DE CÓDIGO -->
-    <footer class="mt-6 pt-5 border-t border-hub-border/70 flex flex-col gap-4 text-xs text-slate-400">
+    <footer class="mt-4 pt-5 border-t border-hub-border/70 flex flex-col gap-4 text-xs text-slate-400">
       <div class="flex flex-wrap items-center justify-center sm:justify-between gap-3">
         <div class="flex flex-wrap items-center justify-center gap-4">
           <button type="button" onclick="openLegalModal('privacy')" class="hover:text-hub-sky transition-colors">
@@ -225,13 +244,13 @@
 
         <button
           type="button"
-          onclick="openCreatorModal()"
+          onclick="openCreatorModal('files')"
           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-hub-surface hover:bg-hub-surfaceHover text-slate-200 border border-hub-border font-medium transition-colors"
         >
           <svg class="w-3.5 h-3.5 text-hub-sky" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
           </svg>
-          <span>Gerenciar Links / Gerar Código</span>
+          <span>Gerenciar Links & Ads</span>
         </button>
       </div>
 
@@ -242,15 +261,15 @@
   </div>
 
   <!-- ========================================================================= -->
-  <!-- MODAL DE DESBLOQUEIO DE DOWNLOAD (COM MARGEM SEGURA PARA ADSENSE)         -->
+  <!-- MODAL DE DOWNLOAD INSTANTÂNEO (SEM TEMPO DE ESPERA + SMARTLINK ADSTERRA)   -->
   <!-- ========================================================================= -->
   <div id="downloadModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
     <div class="w-full max-w-md rounded-3xl bg-hub-surface border border-hub-border shadow-2xl overflow-hidden animate-card">
       
       <div class="px-5 py-4 bg-[#101829] border-b border-hub-border flex items-center justify-between">
         <div class="flex items-center gap-2">
-          <span class="w-2.5 h-2.5 rounded-full bg-hub-freeText animate-pulse"></span>
-          <span class="text-xs font-bold uppercase tracking-wider text-slate-300">Preparando Arquivo</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Link Pronto — Sem Espera</span>
         </div>
         <button type="button" onclick="closeDownloadModal()" class="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-hub-surface transition-colors">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -259,7 +278,8 @@
         </button>
       </div>
 
-      <div class="p-5 flex flex-col gap-5">
+      <div class="p-5 flex flex-col gap-4">
+        <!-- Info do Arquivo Selecionado -->
         <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-hub-bg/80 border border-hub-border">
           <div id="modalFileIcon" class="w-12 h-12 rounded-xl bg-hub-iconBox flex items-center justify-center text-hub-sky shrink-0"></div>
           <div class="min-w-0 flex-1">
@@ -271,55 +291,70 @@
           </span>
         </div>
 
-        <!-- ETAPA DO PATROCINADOR -->
-        <div class="w-full rounded-2xl bg-hub-bg border border-hub-border ad-container-pattern p-5 flex flex-col items-center justify-center text-center min-h-[150px] relative">
-          <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 text-[10px] font-bold tracking-widest uppercase mb-2">
-            PARCEIRO
+        <!-- ========================================================================= -->
+        <!-- [ADSTERRA SLOT 4 - BANNER 300x250 / NATIVE DENTRO DO MODAL DE DOWNLOAD]   -->
+        <!-- ========================================================================= -->
+        <div id="adsterra-modal-banner" class="w-full rounded-2xl bg-hub-bg border border-hub-border ad-container-pattern p-4 flex flex-col items-center justify-center text-center min-h-[160px] relative overflow-hidden">
+          <!-- COLE AQUI O CÓDIGO DO BANNER 300x250 OU NATIVE BANNER DA ADSTERRA -->
+          <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 text-[10px] font-bold tracking-widest uppercase mb-1.5">
+            PUBLICIDADE • ADSTERRA 300x250
           </span>
-          <p class="text-sm font-semibold text-slate-100">Ajude a manter o Gito Hub gratuito</p>
-          <p class="text-xs text-slate-400 mt-1 max-w-xs">
-            Após a contagem, abra a página do patrocinador. Depois, volte a esta aba para baixar seu arquivo.
+          <p class="text-xs sm:text-sm font-semibold text-slate-200">Slot Banner 300x250 / Native Banner</p>
+          <p class="text-[11px] text-slate-400 mt-1 max-w-xs">
+            Cole aqui o script 300x250 da Adsterra para exibir antes dos botões de download.
           </p>
         </div>
 
-        <!-- Barra de Progresso do Temporizador -->
-        <div class="flex flex-col gap-1.5 pt-1">
-          <div class="flex items-center justify-between text-xs">
-            <span id="timerStatusText" class="text-slate-300 font-medium">Preparando link seguro...</span>
-            <span id="timerSecondsBadge" class="font-bold text-hub-sky">10s</span>
-          </div>
-          <div class="w-full h-2 rounded-full bg-hub-bg overflow-hidden border border-hub-border">
-            <div id="timerProgressBar" class="h-full bg-gradient-to-r from-blue-600 to-emerald-400 w-0 transition-all duration-1000 ease-linear"></div>
-          </div>
+        <!-- Status Imediato (Sem Contador) -->
+        <div class="px-3.5 py-2.5 rounded-xl bg-blue-500/10 border border-blue-500/20 text-center">
+          <p id="stepStatusText" class="text-xs font-medium text-blue-200">
+            Clique no Passo 1 para abrir o patrocinador em nova aba e liberar o arquivo na hora:
+          </p>
         </div>
 
-        <!-- Botão de Download Final (Espaçamento seguro em relação ao bloco de anúncio acima) -->
-        <button
-          type="button"
-          id="finalDownloadBtn"
-          disabled
-          onclick="triggerFinalDownload()"
-          class="mt-1 w-full py-3.5 px-5 rounded-2xl font-bold text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-slate-700/60 text-slate-400 cursor-not-allowed border border-slate-600/40"
-        >
-          <svg id="btnLockIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-          </svg>
-          <span id="finalDownloadBtnText">AGUARDE 10 SEGUNDOS...</span>
-        </button>
+        <!-- Botões de Ação Imediata (Passo 1: Smartlink -> Passo 2: Arquivo Final) -->
+        <div class="flex flex-col gap-2.5">
+          <button
+            type="button"
+            id="step1SponsorBtn"
+            onclick="openSponsorStep()"
+            class="w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-slate-950 cursor-pointer shadow-lg shadow-amber-950/40"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            <span id="step1BtnText">1. ABRIR PATROCINADOR (LIBERAR)</span>
+          </button>
+
+          <button
+            type="button"
+            id="finalDownloadBtn"
+            disabled
+            onclick="triggerFinalDownload()"
+            class="w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-slate-800/80 text-slate-500 cursor-not-allowed border border-slate-700/60"
+          >
+            <svg id="btnLockIcon" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span id="finalDownloadBtnText">2. BAIXAR ARQUIVO AGORA</span>
+          </button>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- ========================================================================= -->
-  <!-- MODAL DO CRIADOR: GERENCIAR LINKS / GERAR CÓDIGO                          -->
+  <!-- MODAL DO CRIADOR: GERENCIAR LINKS & CONFIGURAR ADSTERRA                   -->
   <!-- ========================================================================= -->
   <div id="creatorModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
     <div class="w-full max-w-lg rounded-3xl bg-hub-surface border border-hub-border shadow-2xl overflow-hidden my-auto animate-card">
       <div class="px-5 py-4 bg-[#101829] border-b border-hub-border flex items-center justify-between">
         <div>
-          <h2 class="text-sm sm:text-base font-bold text-white">Gerenciar Links / Gerar Código</h2>
-          <p class="text-xs text-slate-400">Cadastre seus arquivos aqui e copie o código pronto para salvar no HTML</p>
+          <h2 class="text-sm sm:text-base font-bold text-white">Gerenciar Links & Anúncios Adsterra</h2>
+          <p class="text-xs text-slate-400">Adicione templates ou configure seu Smartlink e scripts</p>
         </div>
         <button type="button" onclick="closeCreatorModal()" class="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-hub-surface">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -328,7 +363,18 @@
         </button>
       </div>
 
-      <div class="p-5 flex flex-col gap-3.5">
+      <!-- Abas do Modal -->
+      <div class="grid grid-cols-2 border-b border-hub-border bg-[#0e1626] text-xs font-bold">
+        <button type="button" id="tabBtnFiles" onclick="switchCreatorTab('files')" class="py-3 text-hub-sky border-b-2 border-blue-500 transition-colors">
+          Templates & Código
+        </button>
+        <button type="button" id="tabBtnAds" onclick="switchCreatorTab('ads')" class="py-3 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition-colors">
+          Configurar Adsterra
+        </button>
+      </div>
+
+      <!-- ABA 1: CADASTRAR TEMPLATES -->
+      <div id="tabContentFiles" class="p-5 flex flex-col gap-3.5">
         <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1">Nome do Template / Arquivo *</label>
           <input type="text" id="newTitle" placeholder="Ex: Template Avee Player Neon" class="w-full bg-hub-bg text-white text-sm rounded-xl px-3.5 py-2.5 border border-hub-border focus:border-blue-500 focus:outline-none" />
@@ -353,30 +399,56 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">Link Final de Download (Drive, MediaFire, Mega, Encurtador) *</label>
-          <input type="text" id="newUrl" placeholder="https://www.mediafire.com/file/... ou link do seu encurtador" class="w-full bg-hub-bg text-white text-sm rounded-xl px-3.5 py-2.5 border border-hub-border focus:border-blue-500 focus:outline-none" />
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Link Final de Download (Drive, MediaFire, Mega) *</label>
+          <input type="text" id="newUrl" placeholder="https://www.mediafire.com/file/..." class="w-full bg-hub-bg text-white text-sm rounded-xl px-3.5 py-2.5 border border-hub-border focus:border-blue-500 focus:outline-none" />
         </div>
 
         <button type="button" onclick="addNewTemplate()" class="w-full py-3 rounded-xl bg-hub-accent hover:bg-hub-accentHover text-white font-bold text-xs uppercase tracking-wider transition-colors">
           + Adicionar Template & Gerar Código
         </button>
 
-        <!-- Área de Código Gerado -->
         <div id="generatedCodeWrapper" class="mt-1 pt-3 border-t border-hub-border">
           <div class="flex items-center justify-between mb-1.5">
-            <span class="text-xs font-semibold text-emerald-400">Código gerado (substitua a linha "const FILES_DATA = ..."):</span>
+            <span class="text-xs font-semibold text-emerald-400">Código gerado (substitua no seu HTML):</span>
             <button type="button" onclick="copyGeneratedCode()" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold shrink-0 ml-2">
               Copiar Código
             </button>
           </div>
-          <textarea id="generatedCodeBox" rows="6" readonly placeholder="Preencha os campos acima e clique em '+ Adicionar Template & Gerar Código' para ver o código aqui..." class="w-full bg-hub-bg text-emerald-300 font-mono text-[11px] p-2.5 rounded-xl border border-hub-border focus:outline-none"></textarea>
+          <textarea id="generatedCodeBox" rows="5" readonly placeholder="Adicione um template acima para gerar o bloco const FILES_DATA = [...]..." class="w-full bg-hub-bg text-emerald-300 font-mono text-[11px] p-2.5 rounded-xl border border-hub-border focus:outline-none"></textarea>
+        </div>
+      </div>
+
+      <!-- ABA 2: CONFIGURAR SMARTLINK & MAPA DE SCRIPTS ADSTERRA -->
+      <div id="tabContentAds" class="hidden p-5 flex flex-col gap-3.5 text-xs">
+        <div>
+          <label class="block font-semibold text-slate-300 mb-1">Direct Link / Smartlink da Adsterra (Nova Aba):</label>
+          <div class="flex gap-2">
+            <input type="text" id="smartlinkInput" class="flex-1 bg-hub-bg text-emerald-300 font-mono text-xs rounded-xl px-3 py-2.5 border border-hub-border focus:border-blue-500 focus:outline-none" />
+            <button type="button" onclick="updateSmartlinkUrl()" class="px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold shrink-0">
+              Aplicar
+            </button>
+          </div>
+          <p class="text-[11px] text-slate-400 mt-1">
+            Este link abre em nova aba imediatamente ao clicar no Passo 1 de qualquer download.
+          </p>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-hub-bg border border-hub-border space-y-2 text-slate-300">
+          <p class="font-bold text-white text-xs uppercase tracking-wider">Onde colar os outros scripts da Adsterra no código:</p>
+          <ul class="space-y-1.5 text-[11px] text-slate-300 list-disc pl-4">
+            <li><strong class="text-amber-400">Popunder (Janela Nova):</strong> Cole dentro da tag <code>&lt;head&gt;</code> em <code>[ADSTERRA SLOT 1 - POPUNDER]</code>.</li>
+            <li><strong class="text-amber-400">Social Bar (Notificação Flutuante):</strong> Cole antes de <code>&lt;/body&gt;</code> em <code>[ADSTERRA SLOT 6 - SOCIAL BAR]</code>.</li>
+            <li><strong class="text-sky-400">Banner Topo & Rodapé (728x90 / 320x50):</strong> Cole dentro de <code>#adsterra-top-banner</code> e <code>#adsterra-footer-banner</code>.</li>
+            <li><strong class="text-sky-400">Native Banner (Entre Arquivos):</strong> Aparece automaticamente a cada 2 arquivos na constante <code>ADSTERRA_INFEED_HTML</code>.</li>
+            <li><strong class="text-sky-400">Banner 300x250 (Modal de Download):</strong> Cole dentro de <code>#adsterra-modal-banner</code>.</li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
 
   <!-- ========================================================================= -->
-  <!-- MODAL DE PÁGINAS LEGAIS (PRIVACIDADE, TERMOS E CONTATO - ADSENSE)         -->
+  <!-- MODAL DE PÁGINAS LEGAIS (PRIVACIDADE, TERMOS E CONTATO)                   -->
   <!-- ========================================================================= -->
   <div id="legalModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
     <div class="w-full max-w-lg rounded-3xl bg-hub-surface border border-hub-border shadow-2xl overflow-hidden my-auto animate-card">
@@ -400,19 +472,25 @@
 
   <script>
     // =========================================================================
-    // CONFIGURAÇÕES DO GITO HUB
+    // CONFIGURAÇÕES DO GITO HUB & ADSTERRA
     // =========================================================================
     const HUB_SETTINGS = {
-      waitSeconds: 10,     // Tempo de espera antes de liberar o link
-      adEveryNFiles: 3     // Espaçamento visual entre os arquivos
+      adEveryNFiles: 2 // Exibe um bloco Native Banner da Adsterra a cada 2 arquivos
     };
 
-    // Smartlink SDSter​ra: aberto somente após um clique explícito do visitante.
-    const SMARTLINK_URL = "https://asiafilm.org/4/4a31b55a8aa0bf431da37d990c98814e";
+    // Direct Link / Smartlink da Adsterra (abre em nova janela na liberação)
+    let SMARTLINK_URL = "https://asiafilm.org/4/4a31b55a8aa0bf431da37d990c98814e";
+
+    // =========================================================================
+    // [ADSTERRA SLOT 3 - NATIVE BANNER INTERCALADO NA LISTA]
+    // Cole aqui o HTML/Script do seu Native Banner da Adsterra para aparecer
+    // automaticamente entre os cards de arquivos:
+    // =========================================================================
+    const ADSTERRA_INFEED_HTML = ``; // Native Banner agora é carregado uma única vez no topo.
 
     // =========================================================================
     // SEUS TEMPLATES E LINKS DE DOWNLOAD
-    // Substitua esta lista pelo código gerado no botão "Gerenciar Links"
+    // Substitua esta lista pelo código gerado na aba "Templates & Código"
     // =========================================================================
     const FILES_DATA = [];
 
@@ -455,8 +533,9 @@
     let activeCategory = "all";
     let searchQuery = "";
     let selectedFile = null;
-    let countdownInterval = null;
     let sponsorOpened = false;
+    let sponsorTabWindow = null;
+    let sponsorCheckTimer = null;
 
     function getFileIconSvg(category) {
       switch (category) {
@@ -567,7 +646,7 @@
 
         if (FILES_DATA.length === 0) {
           emptyTitle.textContent = "Nenhum template publicado ainda";
-          emptyDesc.textContent = "Sua biblioteca está pronta! Cadastre seus arquivos e disponibilize downloads gratuitos.";
+          emptyDesc.textContent = "Sua biblioteca está pronta com Adsterra e download instantâneo sem espera! Cadastre seus arquivos abaixo.";
           emptyResetBtn.classList.add("hidden");
         } else {
           emptyTitle.textContent = "Nenhum arquivo encontrado nesta pasta";
@@ -613,81 +692,129 @@
           </article>
         `;
 
+        // Injeta slot de Native Banner Adsterra a cada N arquivos
         if ((index + 1) % HUB_SETTINGS.adEveryNFiles === 0 && index !== filtered.length - 1) {
-          html += `
-            <div class="w-full my-1 px-3 py-2 text-center">
-              <span class="text-[10px] tracking-widest uppercase text-slate-500">Gito Hub • Downloads gratuitos</span>
-            </div>
-          `;
+          html += ADSTERRA_INFEED_HTML;
         }
       });
 
       container.innerHTML = html;
     }
 
+    // =========================================================================
+    // FLUXO DE DOWNLOAD SEM TEMPO DE ESPERA (ABRE SMARTLINK E LIBERA NA HORA)
+    // =========================================================================
     function openDownloadModal(fileId) {
       const file = FILES_DATA.find(f => f.id === fileId);
       if (!file) return;
 
       selectedFile = file;
       sponsorOpened = false;
+      sponsorTabWindow = null;
+      if (sponsorCheckTimer) {
+        clearInterval(sponsorCheckTimer);
+        sponsorCheckTimer = null;
+      }
 
       document.getElementById("modalFileIcon").innerHTML = getFileIconSvg(file.category);
       document.getElementById("modalFileName").textContent = file.title;
       document.getElementById("modalFileMeta").textContent = file.description;
 
       const modal = document.getElementById("downloadModal");
-      const btn = document.getElementById("finalDownloadBtn");
-      const btnText = document.getElementById("finalDownloadBtnText");
+      const step1Btn = document.getElementById("step1SponsorBtn");
+      const step1Text = document.getElementById("step1BtnText");
+      const finalBtn = document.getElementById("finalDownloadBtn");
+      const finalBtnText = document.getElementById("finalDownloadBtnText");
       const lockIcon = document.getElementById("btnLockIcon");
-      const statusText = document.getElementById("timerStatusText");
-      const secondsBadge = document.getElementById("timerSecondsBadge");
-      const progressBar = document.getElementById("timerProgressBar");
+      const statusText = document.getElementById("stepStatusText");
 
-      let remaining = HUB_SETTINGS.waitSeconds;
-      const total = HUB_SETTINGS.waitSeconds;
+      // Estado inicial: o visitante precisa abrir e fechar o anúncio novamente.
+      step1Btn.disabled = false;
+      step1Btn.className = "w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-slate-950 cursor-pointer shadow-lg shadow-amber-950/40";
+      step1Text.textContent = "1. ABRIR PATROCINADOR (LIBERAR)";
 
-      btn.disabled = true;
-      btn.className = "mt-1 w-full py-3.5 px-5 rounded-2xl font-bold text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-slate-700/60 text-slate-400 cursor-not-allowed border border-slate-600/40";
+      finalBtn.disabled = true;
+      finalBtn.className = "w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-slate-800/80 text-slate-500 cursor-not-allowed border border-slate-700/60";
       lockIcon.classList.remove("hidden");
-      btnText.textContent = `AGUARDE ${remaining} SEGUNDOS...`;
-      statusText.textContent = "Verificando servidor e gerando link...";
-      secondsBadge.textContent = `${remaining}s`;
-      progressBar.style.width = "0%";
+      finalBtnText.textContent = "2. BAIXAR ARQUIVO AGORA";
+
+      statusText.textContent = "Clique no Passo 1 para abrir o patrocinador em nova aba e liberar o arquivo na hora:";
 
       modal.classList.remove("hidden");
       modal.classList.add("flex");
+    }
 
-      if (countdownInterval) clearInterval(countdownInterval);
+    function openSponsorStep() {
+      if (!selectedFile || sponsorOpened) return;
 
-      setTimeout(() => {
-        progressBar.style.width = `${((total - remaining + 1) / total) * 100}%`;
-      }, 50);
+      // Abre o Smartlink em outra aba e aguarda o visitante fechá-la.
+      // Não usamos "noopener" aqui porque precisamos consultar sponsorTabWindow.closed.
+      const sponsorTab = window.open(SMARTLINK_URL, "_blank");
+      if (!sponsorTab) {
+        showToast("Pop-up bloqueado! Permita abrir nova janela para continuar.");
+        return;
+      }
 
-      countdownInterval = setInterval(() => {
-        remaining--;
+      sponsorTabWindow = sponsorTab;
+      // Impede que a página do anúncio controle a página do Gito Hub.
+      try { sponsorTab.opener = null; } catch (err) {}
 
-        if (remaining > 0) {
-          btnText.textContent = `AGUARDE ${remaining} SEGUNDOS...`;
-          secondsBadge.textContent = `${remaining}s`;
-          const progress = ((total - remaining) / total) * 100;
-          progressBar.style.width = `${progress}%`;
-        } else {
-          clearInterval(countdownInterval);
-          progressBar.style.width = "100%";
-          secondsBadge.textContent = "Liberado!";
-          statusText.textContent = "Pronto! Abra a página do patrocinador para continuar.";
+      const step1Btn = document.getElementById("step1SponsorBtn");
+      const step1Text = document.getElementById("step1BtnText");
+      const statusText = document.getElementById("stepStatusText");
+      const finalBtn = document.getElementById("finalDownloadBtn");
 
-          btn.disabled = false;
-          btn.className = "mt-1 w-full py-3.5 px-5 rounded-2xl font-bold text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 active:scale-[0.99] text-white cursor-pointer shadow-lg shadow-emerald-950/60";
-          lockIcon.classList.add("hidden");
-          btnText.textContent = "CONTINUE TO SPONSOR";
+      step1Btn.disabled = true;
+      step1Btn.className = "w-full py-3 px-5 rounded-2xl font-semibold text-xs tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-hub-bg text-amber-300 border border-amber-500/30 cursor-wait";
+      step1Text.textContent = "ANÚNCIO ABERTO — AGUARDANDO FECHAR";
+      finalBtn.disabled = true;
+      statusText.textContent = "Feche a aba do anúncio e volte para esta página. O botão de download será liberado automaticamente.";
+      showToast("Anúncio aberto! Feche a aba para liberar o download.");
+
+      if (sponsorCheckTimer) clearInterval(sponsorCheckTimer);
+      sponsorCheckTimer = setInterval(() => {
+        // A propriedade closed pode ser consultada mesmo quando a aba é de outro domínio.
+        let adTabClosed = false;
+        try {
+          adTabClosed = !sponsorTabWindow || sponsorTabWindow.closed;
+        } catch (err) {
+          adTabClosed = false;
         }
-      }, 1000);
+
+        if (adTabClosed) {
+          clearInterval(sponsorCheckTimer);
+          sponsorCheckTimer = null;
+          sponsorTabWindow = null;
+          unlockSponsorDownload();
+        }
+      }, 500);
+    }
+
+    function unlockSponsorDownload() {
+      if (sponsorOpened) return;
+      sponsorOpened = true;
+
+      const step1Btn = document.getElementById("step1SponsorBtn");
+      const step1Text = document.getElementById("step1BtnText");
+      const finalBtn = document.getElementById("finalDownloadBtn");
+      const finalBtnText = document.getElementById("finalDownloadBtnText");
+      const lockIcon = document.getElementById("btnLockIcon");
+      const statusText = document.getElementById("stepStatusText");
+
+      step1Btn.disabled = true;
+      step1Btn.className = "w-full py-3 px-5 rounded-2xl font-semibold text-xs tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-hub-bg text-emerald-400 border border-emerald-500/30 cursor-default";
+      step1Text.textContent = "✓ ANÚNCIO FECHADO";
+
+      finalBtn.disabled = false;
+      finalBtn.className = "w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 active:scale-[0.99] text-white cursor-pointer shadow-lg shadow-emerald-950/60";
+      lockIcon.classList.add("hidden");
+      finalBtnText.textContent = "2. BAIXAR ARQUIVO AGORA";
+
+      statusText.textContent = "Anúncio fechado! Download liberado. Clique no botão verde abaixo para baixar seu arquivo.";
+      showToast("Download liberado! Clique em '2. Baixar Arquivo Agora'.");
     }
 
     function closeDownloadModal() {
-      if (countdownInterval) clearInterval(countdownInterval);
       const modal = document.getElementById("downloadModal");
       modal.classList.add("hidden");
       modal.classList.remove("flex");
@@ -696,26 +823,52 @@
     function triggerFinalDownload() {
       if (!selectedFile) return;
 
-      // Etapa 1: o visitante abre o Smartlink por ação própria.
       if (!sponsorOpened) {
-        const sponsorTab = window.open(SMARTLINK_URL, "_blank", "noopener,noreferrer");
-        if (!sponsorTab) {
-          showToast("A nova aba foi bloqueada. Permita pop-ups e tente novamente.");
-          return;
-        }
-
-        sponsorOpened = true;
-        document.getElementById("timerStatusText").textContent =
-          "Patrocinador aberto. Volte aqui para baixar seu arquivo.";
-        document.getElementById("finalDownloadBtnText").textContent = "DOWNLOAD FILE";
-        showToast("Página do patrocinador aberta. Volte para concluir o download.");
+        openSponsorStep();
         return;
       }
 
-      // Etapa 2: o link real do arquivo continua sendo o cadastrado pelo administrador.
       window.open(selectedFile.downloadUrl, "_blank", "noopener,noreferrer");
-      showToast("Abrindo o arquivo...");
+      showToast("Iniciando download do arquivo...");
       closeDownloadModal();
+    }
+
+    // =========================================================================
+    // PAINEL DE GERENCIAMENTO DE TEMPLATES & CONFIGURAÇÃO ADSTERRA
+    // =========================================================================
+    function switchCreatorTab(tab) {
+      const tabFiles = document.getElementById("tabContentFiles");
+      const tabAds = document.getElementById("tabContentAds");
+      const btnFiles = document.getElementById("tabBtnFiles");
+      const btnAds = document.getElementById("tabBtnAds");
+
+      if (tab === "ads") {
+        tabFiles.classList.add("hidden");
+        tabAds.classList.remove("hidden");
+        btnAds.className = "py-3 text-hub-sky border-b-2 border-blue-500 transition-colors";
+        btnFiles.className = "py-3 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition-colors";
+        document.getElementById("smartlinkInput").value = SMARTLINK_URL;
+      } else {
+        tabAds.classList.add("hidden");
+        tabFiles.classList.remove("hidden");
+        btnFiles.className = "py-3 text-hub-sky border-b-2 border-blue-500 transition-colors";
+        btnAds.className = "py-3 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition-colors";
+      }
+    }
+
+    function updateSmartlinkUrl() {
+      const input = document.getElementById("smartlinkInput");
+      let val = input.value.trim();
+      if (!val) {
+        showToast("Cole uma URL válida do Direct Link da Adsterra.");
+        return;
+      }
+      if (!/^https?:\/\//i.test(val)) {
+        val = "https://" + val;
+      }
+      SMARTLINK_URL = val;
+      input.value = SMARTLINK_URL;
+      showToast("Smartlink Adsterra atualizado para esta sessão!");
     }
 
     function updateGeneratedCodeDisplay() {
@@ -729,9 +882,9 @@
       codeBox.value = "const FILES_DATA = " + jsonFormatted + ";";
     }
 
-    function openCreatorModal() {
+    function openCreatorModal(defaultTab = "files") {
       const modal = document.getElementById("creatorModal");
-      updateGeneratedCodeDisplay();
+      switchCreatorTab(defaultTab);
       modal.classList.remove("hidden");
       modal.classList.add("flex");
     }
@@ -800,7 +953,10 @@
       try {
         const copied = document.execCommand("copy");
         if (copied) {
-          showToast("Código copiado! Cole no seu index.html.");
+          // Limpa apenas a caixa/histórico de código; os arquivos do catálogo permanecem intactos.
+          codeBox.value = "";
+          codeBox.blur();
+          showToast("Código copiado! Histórico da caixa limpo; catálogo preservado.");
         } else {
           showToast("Toque dentro da caixa e use Copiar.");
         }
@@ -818,16 +974,14 @@
         title.textContent = "Política de Privacidade";
         body.innerHTML = `
           <p>A sua privacidade é importante para o <strong>Gito Hub</strong>. Esta política descreve como informações são tratadas ao navegar em nosso catálogo de templates e arquivos gratuitos.</p>
-          <p><strong>Links de parceiros:</strong> Antes de liberar alguns downloads, o visitante pode optar por abrir uma página de parceiro publicitário. Essa página é fornecida por terceiros e pode utilizar cookies, tecnologias de rastreamento e redirecionamentos próprios.</p>
-          <p>O Gito Hub não controla as práticas de privacidade, o conteúdo ou a disponibilidade dos sites externos. Consulte as políticas desses provedores antes de continuar.</p>
-          <p><strong>Links Externos:</strong> O Gito Hub funciona como um diretório organizador e redireciona para servidores de arquivos externos (como Google Drive e MediaFire). Não coletamos dados pessoais sensíveis para liberar downloads.</p>
+          <p><strong>Publicidade e Parceiros:</strong> Exibimos anúncios e links de parceiros publicitários (como Adsterra) para manter o portal gratuito. Esses parceiros podem utilizar cookies e tecnologias de redirecionamento próprios.</p>
+          <p><strong>Links Externos:</strong> O Gito Hub funciona como um diretório organizador e redireciona para servidores de arquivos externos (como Google Drive e MediaFire).</p>
         `;
       } else if (type === "terms") {
         title.textContent = "Termos de Uso";
         body.innerHTML = `
           <p>Ao acessar o <strong>Gito Hub</strong>, você concorda em cumprir estes termos de serviço e todas as leis aplicáveis.</p>
-          <p><strong>Uso dos Templates:</strong> Os templates, áudios, overlays e presets listados são disponibilizados gratuitamente para uso criativo em projetos pessoais e edições, respeitando eventuais créditos indicados na descrição de cada arquivo.</p>
-          <p><strong>Disponibilidade:</strong> Os arquivos são hospedados em plataformas externas de armazenamento. Reservamo-nos o direito de atualizar, organizar ou remover links a qualquer momento sem aviso prévio.</p>
+          <p><strong>Uso dos Templates:</strong> Os templates, áudios, overlays e presets listados são disponibilizados gratuitamente para uso criativo em projetos pessoais e edições.</p>
         `;
       } else {
         title.textContent = "Contato & Suporte";
@@ -837,7 +991,6 @@
             <p class="text-slate-200 font-semibold">Canal Oficial Gito Hub</p>
             <p class="text-slate-400 text-xs mt-1">Envie sua mensagem diretamente pelo nosso perfil oficial ou e-mail de suporte cadastrado na plataforma.</p>
           </div>
-          <p class="text-xs text-slate-400">Tempo médio de resposta: até 48 horas úteis.</p>
         `;
       }
 
@@ -877,7 +1030,10 @@
       renderFiles();
     });
   </script>
-  <!-- Adsterra ad code supplied by the site owner -->
-  <script data-cfasync="false" src="https://accountut.com/1/c2d9f20ea8a583dbbc27aa58d284c743"></script>
+
+  <!-- ========================================================================= -->
+  <!-- ADSTERRA SOCIAL BAR                                                       -->
+  <!-- ========================================================================= -->
+  <script data-cfasync="false" src="https://bellnewyork.org/14/cb67148933adbd1963bd9a366bad7d34"></script>
 </body>
 </html>
